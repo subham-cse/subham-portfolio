@@ -1,0 +1,45 @@
+import { Award } from 'lucide-react'
+import { certifications } from '../data/portfolio'
+
+export default function Certifications() {
+  return (
+    <section id="certifications" className="section-padding content-layer">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="text-center mb-16">
+          <p className="text-cyan-400 font-mono text-sm tracking-widest uppercase mb-3">// credentials</p>
+          <h2 className="text-4xl md:text-5xl font-black">
+            <span className="text-white">Certifi</span>
+            <span className="gradient-text">cations</span>
+          </h2>
+          <p className="text-slate-400 mt-3 text-sm font-mono">{certifications.length} verified credentials</p>
+        </div>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+          {certifications.map((cert) => {
+            const isCyan = cert.color === 'cyan'
+            return (
+              <div
+                key={cert.id}
+                className={`glass rounded-2xl p-6 border transition-all duration-300 hover:scale-105 ${
+                  isCyan
+                    ? 'border-cyan-500/20 hover:border-cyan-500/50 hover:shadow-glow-cyan'
+                    : 'border-violet-500/20 hover:border-violet-500/50 hover:shadow-glow-violet'
+                }`}
+              >
+                <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-4 ${
+                  isCyan ? 'bg-cyan-500/15' : 'bg-violet-500/15'
+                }`}>
+                  <Award size={24} className={isCyan ? 'text-cyan-400' : 'text-violet-400'} />
+                </div>
+                <h3 className="text-white font-semibold text-sm leading-snug mb-2">{cert.title}</h3>
+                <p className={`text-xs font-mono mb-1 ${isCyan ? 'text-cyan-400' : 'text-violet-400'}`}>{cert.issuer}</p>
+                <p className="text-slate-500 text-xs mb-3">{cert.platform}</p>
+                {cert.date && <span className="text-xs font-mono text-slate-500">{cert.date}</span>}
+              </div>
+            )
+          })}
+        </div>
+      </div>
+    </section>
+  )
+}
