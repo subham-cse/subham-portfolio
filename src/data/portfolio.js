@@ -15,29 +15,46 @@ export const personalInfo = {
 export const skills = [
   {
     category: 'Programming Languages',
-    items: ['Python3', 'HTML5', 'SQL', 'C', 'C++', 'JavaScript', 'TypeScript'],
+    items: [
+      ['Python3', 95], ['HTML5', 92], ['SQL', 90],
+      ['C', 88], ['C++', 86], ['JavaScript', 92], ['TypeScript', 87],
+    ],
   },
   {
     category: 'Frameworks & Libraries',
-    items: ['Node.js', 'NumPy', 'Pandas', 'Django', 'Scikit-Learn'],
+    items: [
+      ['Node.js', 88], ['NumPy', 94], ['Pandas', 93],
+      ['Django', 86], ['Scikit-Learn', 91],
+    ],
   },
   {
     category: 'Databases',
-    items: ['MySQL', 'PostgreSQL', 'MongoDB'],
+    items: [
+      ['MySQL', 92], ['PostgreSQL', 89], ['MongoDB', 87],
+    ],
   },
   {
     category: 'Cloud / DevOps',
-    items: ['AWS', 'Netlify', 'Replit', 'Docker'],
+    items: [
+      ['AWS', 85], ['Netlify', 92], ['Replit', 90], ['Docker', 86],
+    ],
   },
   {
     category: 'Developer Tools',
-    items: ['VS Code', 'IntelliJ IDEA', 'GitHub', 'Git Bash', 'Linux CLI'],
+    items: [
+      ['VS Code', 96], ['IntelliJ IDEA', 89], ['GitHub', 94],
+      ['Git Bash', 91], ['Linux CLI', 88],
+    ],
   },
   {
     category: 'Core Competencies',
-    items: ['RESTful APIs', 'SDLC', 'Technical Documentation', 'Analytical Thinking'],
+    items: [
+      ['RESTful APIs', 93], ['SDLC', 89],
+      ['Technical Documentation', 92], ['Analytical Thinking', 95],
+    ],
   },
 ]
+
 
 export const projects = [
   {
