@@ -96,6 +96,7 @@ export const experience = [
     company: 'IBM SkillsBuild — AICTE & BharatCares',
     period: 'Jul 2026 – Sep 2026',
     badge: 'Verified Credential',
+    certLink: 'https://skills.yourlearning.ibm.com/certificate/share/3d526cf3cdewogICJvYmplY3RUeXBlIiA6ICJBQ1RJVklUWSIsCiAgImxlYXJuZXJDTlVNIiA6ICI4NzA4NDk1UkVHIiwKICAib2JqZWN0SWQiIDogIlBMQU4tQ0Q3REVEMkIxMDhCIgp9e768fb8520-10',
     focus: 'Enterprise-level predictive modeling and production AI workflows',
     tech: ['Python', 'Scikit-Learn', 'Machine Learning', 'Data Preprocessing', 'IBM Cloud/SkillsBuild'],
     points: [
@@ -109,6 +110,7 @@ export const experience = [
     company: 'Internship Studio',
     period: 'Apr 2026 – Jul 2026',
     badge: 'Certificate Verified',
+    certLink: 'https://drive.google.com/file/d/1D9AzzdAKJ7kAr9HXmTf5k7QwJgmGCxJl/view?usp=sharing',
     focus: 'Neural architectures and automated computer vision systems',
     tech: ['Python', 'Scikit-Learn', 'OpenCV', 'Matplotlib', 'GenAI APIs', 'Neural Networks (MLP)'],
     points: [
@@ -122,6 +124,7 @@ export const experience = [
     company: 'Tata Group Job Simulation — Forage',
     period: 'Dec 2025 – Jan 2026',
     badge: 'Virtual Simulation',
+    certLink: 'https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_697256fc7ad650d3cc6b94c5_1769245844109_completion_certificate.pdf',
     focus: 'Exploratory data analysis, autonomous agent workflows, and risk modeling',
     tech: ['Python', 'Pandas', 'Scikit-Learn', 'OpenAI API', 'LangChain', 'Tableau', 'Power BI'],
     points: [
@@ -130,6 +133,7 @@ export const experience = [
     ],
   },
 ]
+
 
 export const certifications = [
   {
@@ -171,6 +175,7 @@ export const certifications = [
     platform: 'Reliance Foundation',
     date: 'Aug 2026',
     color: 'cyan',
+    link: 'https://skills.yourlearning.ibm.com/certificate/share/3d526cf3cdewogICJvYmplY3RUeXBlIiA6ICJBQ1RJVklUWSIsCiAgImxlYXJuZXJDTlVNIiA6ICI4NzA4NDk1UkVHIiwKICAib2JqZWN0SWQiIDogIlBMQU4tQ0Q3REVEMkIxMDhCIgp9e768fb8520-10',
   },
   {
     id: 6,

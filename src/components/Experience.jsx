@@ -1,4 +1,4 @@
-import { CheckCircle2, Clock, Cpu } from 'lucide-react'
+import { CheckCircle2, Clock, Cpu, ExternalLink } from 'lucide-react'
 import { experience } from '../data/portfolio'
 
 export default function Experience() {
@@ -45,14 +45,32 @@ export default function Experience() {
                           <Clock size={12} />
                           {exp.period}
                         </span>
-                        <span className={`flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-mono border ${
-                          idx % 2 === 0
-                            ? 'bg-cyan-500/10 text-cyan-400 border-cyan-500/20'
-                            : 'bg-violet-500/10 text-violet-400 border-violet-500/20'
-                        }`}>
-                          <CheckCircle2 size={11} />
-                          {exp.badge}
-                        </span>
+                        {exp.certLink ? (
+                          <a
+                            href={exp.certLink}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className={`flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-mono border cursor-pointer
+                              hover:scale-105 transition-all duration-200 ${
+                              idx % 2 === 0
+                                ? 'bg-cyan-500/10 text-cyan-400 border-cyan-500/20 hover:bg-cyan-500/20 hover:border-cyan-500/50'
+                                : 'bg-violet-500/10 text-violet-400 border-violet-500/20 hover:bg-violet-500/20 hover:border-violet-500/50'
+                            }`}
+                          >
+                            <CheckCircle2 size={11} />
+                            {exp.badge}
+                            <ExternalLink size={10} className="ml-0.5 opacity-70" />
+                          </a>
+                        ) : (
+                          <span className={`flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-mono border ${
+                            idx % 2 === 0
+                              ? 'bg-cyan-500/10 text-cyan-400 border-cyan-500/20'
+                              : 'bg-violet-500/10 text-violet-400 border-violet-500/20'
+                          }`}>
+                            <CheckCircle2 size={11} />
+                            {exp.badge}
+                          </span>
+                        )}
                       </div>
                     </div>
 

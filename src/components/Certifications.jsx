@@ -1,4 +1,4 @@
-import { Award } from 'lucide-react'
+import { Award, ExternalLink } from 'lucide-react'
 import { certifications } from '../data/portfolio'
 
 export default function Certifications() {
@@ -20,7 +20,7 @@ export default function Certifications() {
             return (
               <div
                 key={cert.id}
-                className={`glass rounded-2xl p-6 border transition-all duration-300 hover:scale-105 ${
+                className={`glass rounded-2xl p-6 border transition-all duration-300 hover:scale-105 flex flex-col ${
                   isCyan
                     ? 'border-cyan-500/20 hover:border-cyan-500/50 hover:shadow-glow-cyan'
                     : 'border-violet-500/20 hover:border-violet-500/50 hover:shadow-glow-violet'
@@ -34,7 +34,23 @@ export default function Certifications() {
                 <h3 className="text-white font-semibold text-sm leading-snug mb-2">{cert.title}</h3>
                 <p className={`text-xs font-mono mb-1 ${isCyan ? 'text-cyan-400' : 'text-violet-400'}`}>{cert.issuer}</p>
                 <p className="text-slate-500 text-xs mb-3">{cert.platform}</p>
-                {cert.date && <span className="text-xs font-mono text-slate-500">{cert.date}</span>}
+                {cert.date && <span className="text-xs font-mono text-slate-500 mb-3">{cert.date}</span>}
+
+                {/* View Certificate link */}
+                {cert.link && (
+                  <a
+                    href={cert.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`mt-auto inline-flex items-center gap-1.5 text-xs font-mono font-semibold cursor-pointer
+                      transition-all duration-200 hover:underline ${
+                      isCyan ? 'text-cyan-400 hover:text-cyan-300' : 'text-violet-400 hover:text-violet-300'
+                    }`}
+                  >
+                    <ExternalLink size={11} />
+                    View Certificate
+                  </a>
+                )}
               </div>
             )
           })}
@@ -43,3 +59,4 @@ export default function Certifications() {
     </section>
   )
 }
+
