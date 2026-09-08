@@ -202,6 +202,16 @@ export const certifications = [
     color: 'cyan',
     link: 'https://drive.google.com/file/d/1vdejfNYgPYfWdPpWskMbXRHSpB2s7aZk/view?usp=sharing',
   },
+  {
+    id: 8,
+    title: 'AWS Certified Developer',
+    issuer: 'Amazon Web Services (AWS)',
+    platform: 'Infosys SpringBoard',
+    date: '',
+    color: 'amber',
+    icon: 'cloud',
+    link: 'https://drive.google.com/file/d/1UShsynwy2JAWxFv9Gt5YTyqCipMmFAQ_/view?usp=sharing',
+  },
 ]
 
 export const extracurricular = {
