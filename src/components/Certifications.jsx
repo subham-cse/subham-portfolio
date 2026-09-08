@@ -36,20 +36,43 @@ export default function Certifications() {
                 <p className="text-slate-500 text-xs mb-3">{cert.platform}</p>
                 {cert.date && <span className="text-xs font-mono text-slate-500 mb-3">{cert.date}</span>}
 
-                {/* View Certificate link */}
+                {/* Single View Certificate link */}
                 {cert.link && (
                   <a
                     href={cert.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`mt-auto inline-flex items-center gap-1.5 text-xs font-mono font-semibold cursor-pointer
-                      transition-all duration-200 hover:underline ${
-                      isCyan ? 'text-cyan-400 hover:text-cyan-300' : 'text-violet-400 hover:text-violet-300'
+                    className={`mt-auto inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-mono font-semibold cursor-pointer border transition-all duration-200 ${
+                      isCyan
+                        ? 'border-cyan-500/30 text-cyan-300 bg-cyan-500/10 hover:bg-cyan-500/20 hover:border-cyan-500/60 hover:shadow-glow-cyan'
+                        : 'border-violet-500/30 text-violet-300 bg-violet-500/10 hover:bg-violet-500/20 hover:border-violet-500/60 hover:shadow-glow-violet'
                     }`}
                   >
-                    <ExternalLink size={11} />
+                    <ExternalLink size={12} />
                     View Certificate
                   </a>
+                )}
+
+                {/* Dual verification links (e.g., multi-part credentials) */}
+                {cert.links && cert.links.length > 0 && (
+                  <div className="mt-auto flex items-center gap-2">
+                    {cert.links.map((sublink) => (
+                      <a
+                        key={sublink.label}
+                        href={sublink.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`flex-1 inline-flex items-center justify-center gap-1 px-2 py-1.5 rounded-lg text-xs font-mono font-semibold cursor-pointer border transition-all duration-200 ${
+                          isCyan
+                            ? 'border-cyan-500/30 text-cyan-300 bg-cyan-500/10 hover:bg-cyan-500/20 hover:border-cyan-500/60 hover:shadow-glow-cyan'
+                            : 'border-violet-500/30 text-violet-300 bg-violet-500/10 hover:bg-violet-500/20 hover:border-violet-500/60 hover:shadow-glow-violet'
+                        }`}
+                      >
+                        <ExternalLink size={11} />
+                        {sublink.label}
+                      </a>
+                    ))}
+                  </div>
                 )}
               </div>
             )
