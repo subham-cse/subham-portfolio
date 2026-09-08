@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Github, Linkedin, Mail, Phone, MapPin, Download, ArrowDown, ExternalLink } from 'lucide-react'
 import { personalInfo } from '../data/portfolio'
-import HeroCanvas from './HeroCanvas'
 import { useMousePosition } from '../hooks/useMousePosition'
 
 const titles = [
@@ -131,20 +130,37 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Right — 3D Canvas */}
-        <div className="relative h-[500px] md:h-[600px] w-full">
-          <HeroCanvas mousePosition={mousePosition} />
+        {/* Right — Portrait Photo */}
+        <div className="relative h-[500px] md:h-[600px] w-full flex items-center justify-center">
+          
+          {/* Framed Image Container */}
+          <div className="relative inline-block rounded-3xl border-2 border-cyan-500/30 shadow-glow-cyan bg-cyber-surface/40 backdrop-blur-md p-1.5 group overflow-hidden">
+            
+            {/* Inner Glows */}
+            <div className="absolute -top-10 -left-10 w-40 h-40 bg-cyan-500/20 rounded-full blur-3xl pointer-events-none group-hover:bg-cyan-500/30 transition-all duration-700" />
+            <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-violet-500/20 rounded-full blur-3xl pointer-events-none group-hover:bg-violet-500/30 transition-all duration-700" />
+            
+            {/* Portrait Image */}
+            <img 
+              src="/Profile.jpg" 
+              alt="Subham Mallick Portrait" 
+              className="relative z-10 block max-h-[460px] w-auto h-auto rounded-2xl object-contain filter drop-shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]"
+            />
+            
+            {/* Glass reflection overlay */}
+            <div className="absolute inset-0 bg-gradient-to-tr from-white/0 via-white/5 to-white/0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
+          </div>
 
           {/* Floating stat cards */}
-          <div className="absolute top-8 right-0 glass glow-border rounded-xl px-4 py-3 text-center">
+          <div className="absolute top-12 md:top-8 right-2 md:-right-4 glass glow-border rounded-xl px-4 py-3 text-center z-20 hover:scale-105 transition-transform duration-300">
             <div className="text-2xl font-black gradient-text">9.78</div>
             <div className="text-xs text-slate-400 font-mono">CGPA</div>
           </div>
-          <div className="absolute bottom-16 left-0 glass glow-border rounded-xl px-4 py-3 text-center">
+          <div className="absolute bottom-24 md:bottom-16 left-2 md:-left-4 glass glow-border rounded-xl px-4 py-3 text-center z-20 hover:scale-105 transition-transform duration-300">
             <div className="text-2xl font-black gradient-text">2+</div>
             <div className="text-xs text-slate-400 font-mono">Projects</div>
           </div>
-          <div className="absolute bottom-8 right-8 glass glow-border rounded-xl px-4 py-3 text-center">
+          <div className="absolute bottom-10 md:bottom-8 right-6 md:right-4 glass glow-border rounded-xl px-4 py-3 text-center z-20 hover:scale-105 transition-transform duration-300">
             <div className="text-2xl font-black gradient-text">AI/ML</div>
             <div className="text-xs text-slate-400 font-mono">Specialist</div>
           </div>
